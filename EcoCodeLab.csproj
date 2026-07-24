@@ -9,6 +9,7 @@
 
   <ItemGroup>
     <Folder Include="Data\Output\" />
+    <Folder Include="Doc\" />
   </ItemGroup>
 
 </Project>
