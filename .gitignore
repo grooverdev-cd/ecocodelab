@@ -427,3 +427,7 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Archivos generados en runtime
+/Data/output/*.csv
+/Data/output/*.txt

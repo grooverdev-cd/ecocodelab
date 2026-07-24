@@ -8,9 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Core\" />
-    <Folder Include="Data\" />
-    <Folder Include="UI\" />
+    <Folder Include="Data\Output\" />
   </ItemGroup>
 
 </Project>
